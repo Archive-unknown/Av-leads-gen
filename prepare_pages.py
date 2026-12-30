@@ -18,3 +18,12 @@ analytics.write_text(analytics.read_text().replace("location.pathname.replace", 
 app = target / "assets/app.js"
 app.write_text(app.read_text().replace("source=location.pathname;", "source=location.pathname.replace(/^\\/Av-leads-gen(?=\\/|$)/i,'')||'/';"))
 (target / ".nojekyll").touch()
+
+# Mirror the generated Pages files at the branch root so either supported
+# publishing folder serves the real website, not the repository README.
+for entry in target.iterdir():
+    destination = Path(entry.name)
+    if entry.is_dir():
+        shutil.copytree(entry, destination, dirs_exist_ok=True)
+    else:
+        shutil.copy2(entry, destination)

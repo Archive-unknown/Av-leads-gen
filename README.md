@@ -41,6 +41,6 @@ The initial migration was applied to the dedicated Av-leads-gen Supabase project
 
 ## GitHub Pages test
 
-The public repository contains a fictional-data-only demo. The GitHub Pages build in `docs/` is configured for the repository path `/Av-leads-gen/`. In repository Settings > Pages, select Deploy from a branch, main, /docs, and Save. The expected site URL is https://archive-unknown.github.io/Av-leads-gen/ after deployment. The dashboard is a public demo, not an authenticated admin area. No real personal information should be submitted. The Supabase migration is provisioned but the demo does not connect to it. Run `python3 build.py && python3 prepare_pages.py` to refresh both builds.
+The public repository contains a fictional-data-only demo. The GitHub Pages build is mirrored in both the branch root and `docs/`, configured for the repository path `/Av-leads-gen/`. In repository Settings > Pages, select Deploy from a branch, main, and either / (root) or /docs, then Save. The expected site URL is https://archive-unknown.github.io/Av-leads-gen/ after deployment. The dashboard is a public demo, not an authenticated admin area. No real personal information should be submitted. The Supabase migration is provisioned but the demo does not connect to it. Run `python3 build.py && python3 prepare_pages.py` to refresh both builds.
 
 The MIB AV mobile home screen icon and app name are configured through the web app manifest and Apple touch icon. The installed shortcut uses the lightning bolt and dark background.
