@@ -356,7 +356,7 @@ html[data-theme=dark] .account-error{color:#ffb5a9}
 html[data-theme=dark] .account-saved{background:#213a25;color:#caf1c5}
 @media(max-width:600px){.account-avatar{width:78px;height:78px}.account-actions .account-back{flex-basis:82px}.account-review-section dl div{grid-template-columns:minmax(80px,36%) 1fr}.account-chip span{font-size:.85rem;padding:7px 10px}}
 
-/* Dedicated Sintech operations workspace. Public pages keep their existing styling. */
+/* Dedicated MIB AV operations workspace. Public pages keep their existing styling. */
 .admin-body{--ops-bg:#f3f5f4;--ops-surface:#fff;--ops-border:#dfe5e1;--ops-ink:#101913;--ops-muted:#5c6e63;--ops-accent:#227e13}
 html[data-theme=dark] .admin-body{--ops-bg:#0d1410;--ops-surface:#152018;--ops-border:#2d3e31;--ops-ink:#f2f6f2;--ops-muted:#a8b8ac;--ops-accent:#71ef51}
 .admin-body .header .nav{height:58px;max-width:none;width:calc(100% - 40px)}

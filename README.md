@@ -1,5 +1,5 @@
-# Sintech AV
-Private Sintech AV website. The public page layouts are pre-rendered HTML with distinct URLs. The demo uses browser storage with fictional data, not a live database or authentication service. No personal data should be entered.
+# MIB AV
+Private MIB AV website. The public page layouts are pre-rendered HTML with distinct URLs. The demo uses browser storage with fictional data, not a live database or authentication service. No personal data should be entered.
  
 Run python3 build.py to generate the static site. Assets are in dist/assets. Netlify configuration is provided for a future deployment. This demo is intentionally noindex. Before public launch, configure the real domain, storage, Supabase Auth and RLS, verify privacy/legal identity/services, verify the company profiles and update guide content, then enable indexability, sitemap and canonical URLs. No real vacancies are advertised.
 
@@ -9,7 +9,7 @@ The owner-only ChatGPT Site preview includes /dashboard/ for managing candidate 
 
 ### Live launch checklist (not activated)
 
-- Provision a dedicated Sintech AV Supabase project in the approved organisation. Use Google authentication for admin users, explicit server-side admin allowlisting, RLS on all exposed tables and server-side validation/rate limiting for public intake. Do not expose service-role keys or use a client-side admin flag. Keep the owner dashboard inaccessible to unauthorised users even when the public site is launched.
+- Provision a dedicated MIB AV Supabase project in the approved organisation. Use Google authentication for admin users, explicit server-side admin allowlisting, RLS on all exposed tables and server-side validation/rate limiting for public intake. Do not expose service-role keys or use a client-side admin flag. Keep the owner dashboard inaccessible to unauthorised users even when the public site is launched.
 - Store candidate applications, business enquiries, candidate profiles, review statuses, notes and shortlists, subscriber consent, unsubscribe flags, email drafts, and notification events in the shared database. Handle profile access by verified user account rather than browser storage.
 - On successful creation of an application or project enquiry, queue one idempotent email notification containing the lead type and a secure dashboard link. Keep email provider secrets on the server. An email failure must not discard a lead. Add retry and delivery-state logging. Set the destination to the owner's approved notification address.
 - Configure a verified email sending service and a branded sender domain. Confirm subscriptions, keep newsletter opt-in separate from job enquiries, and include a working unsubscribe mechanism. Send approved weekly editions only; honour UK local time (Europe/London), default Friday at 09:00, and prevent duplicate deliveries. Do not automatically publish unverified news or fictional vacancies.
@@ -42,3 +42,5 @@ The initial migration was applied to the dedicated Av-leads-gen Supabase project
 ## GitHub Pages test
 
 The public repository contains a fictional-data-only demo. The GitHub Pages build in `docs/` is configured for the repository path `/Av-leads-gen/`. In repository Settings > Pages, select Deploy from a branch, main, /docs, and Save. The expected site URL is https://archive-unknown.github.io/Av-leads-gen/ after deployment. The dashboard is a public demo, not an authenticated admin area. No real personal information should be submitted. The Supabase migration is provisioned but the demo does not connect to it. Run `python3 build.py && python3 prepare_pages.py` to refresh both builds.
+
+The MIB AV mobile home screen icon and app name are configured through the web app manifest and Apple touch icon. The installed shortcut uses the lightning bolt and dark background.
